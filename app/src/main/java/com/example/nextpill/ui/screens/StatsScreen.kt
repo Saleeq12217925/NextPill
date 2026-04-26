@@ -43,40 +43,38 @@ fun StatsScreen(viewModel: MainViewModel) {
         modifier = Modifier
             .fillMaxSize()
             .background(LightBackground)
-            .padding(20.dp),
-        verticalArrangement = Arrangement.spacedBy(20.dp)
+            .padding(horizontal = 20.dp),
+        verticalArrangement = Arrangement.spacedBy(20.dp),
+        contentPadding = PaddingValues(top = 24.dp, bottom = 24.dp)
     ) {
         item {
-            Text("Your Stats", fontSize = 28.sp, fontWeight = FontWeight.Bold, color = DarkText)
-            Spacer(modifier = Modifier.height(4.dp))
-            Text(
-                "Track your medication adherence over time",
-                fontSize = 14.sp,
-                color = LightText
-            )
+            Column {
+                Text("Your Health Stats", fontSize = 28.sp, fontWeight = FontWeight.ExtraBold, color = DarkText)
+                Text("Track your consistency over time", fontSize = 14.sp, color = LightText)
+            }
         }
 
         // ── Today's Progress ─────────────────────────────────────────────────────
         item {
             AdherenceCard(
                 title = "Today's Progress",
-                subtitle = "Medicines fully taken today",
+                subtitle = "Total doses taken today",
                 percentage = todayAdherence,
                 animatedProgress = animatedToday,
-                gradient = listOf(SoftBlue, SoftBlue.copy(alpha = 0.6f)),
-                note = "Resets at midnight each day"
+                gradient = StatsGradient,
+                note = "Resets at midnight"
             )
         }
 
         // ── Overall Adherence ─────────────────────────────────────────────────────
         item {
             AdherenceCard(
-                title = "Overall Adherence",
-                subtitle = "All doses taken ÷ all doses scheduled (every day)",
+                title = "All-Time Accuracy",
+                subtitle = "Total taken vs total scheduled",
                 percentage = overallAdherence,
                 animatedProgress = animatedOverall,
-                gradient = listOf(SoftGreen, SoftGreen.copy(alpha = 0.6f)),
-                note = "Calculated across your full medication history"
+                gradient = SuccessGradient,
+                note = "Calculated across history"
             )
         }
 
@@ -84,9 +82,9 @@ fun StatsScreen(viewModel: MainViewModel) {
         item {
             Card(
                 modifier = Modifier.fillMaxWidth(),
-                shape = RoundedCornerShape(20.dp),
+                shape = RoundedCornerShape(24.dp),
                 colors = CardDefaults.cardColors(containerColor = SurfaceWhite),
-                elevation = CardDefaults.cardElevation(defaultElevation = 4.dp)
+                elevation = CardDefaults.cardElevation(defaultElevation = 2.dp)
             ) {
                 Row(
                     modifier = Modifier.padding(24.dp),
@@ -95,7 +93,7 @@ fun StatsScreen(viewModel: MainViewModel) {
                     Box(
                         modifier = Modifier
                             .size(64.dp)
-                            .clip(RoundedCornerShape(16.dp))
+                            .clip(RoundedCornerShape(18.dp))
                             .background(Brush.linearGradient(CoralGradient)),
                         contentAlignment = Alignment.Center
                     ) {
@@ -103,17 +101,12 @@ fun StatsScreen(viewModel: MainViewModel) {
                     }
                     Spacer(modifier = Modifier.width(16.dp))
                     Column {
-                        Text("Current Streak", fontSize = 14.sp, color = LightText)
+                        Text("Current Streak", fontSize = 14.sp, color = LightText, fontWeight = FontWeight.Medium)
                         Text(
                             "$streak Days",
                             fontSize = 32.sp,
                             fontWeight = FontWeight.ExtraBold,
                             color = DarkText
-                        )
-                        Text(
-                            "Consecutive days all doses taken",
-                            fontSize = 12.sp,
-                            color = LightText
                         )
                     }
                 }
@@ -124,34 +117,34 @@ fun StatsScreen(viewModel: MainViewModel) {
         item {
             Card(
                 modifier = Modifier.fillMaxWidth(),
-                shape = RoundedCornerShape(20.dp),
-                colors = CardDefaults.cardColors(containerColor = DeepIndigo.copy(alpha = 0.08f)),
+                shape = RoundedCornerShape(24.dp),
+                colors = CardDefaults.cardColors(containerColor = DeepIndigo.copy(alpha = 0.05f)),
                 elevation = CardDefaults.cardElevation(defaultElevation = 0.dp)
             ) {
-                Column(modifier = Modifier.padding(20.dp)) {
+                Column(modifier = Modifier.padding(24.dp)) {
                     Text(
-                        "📊 How Adherence Is Calculated",
+                        "📊 Scoring Logic",
                         fontSize = 16.sp,
-                        fontWeight = FontWeight.Bold,
+                        fontWeight = FontWeight.ExtraBold,
                         color = DeepIndigo
+                    )
+                    Spacer(modifier = Modifier.height(16.dp))
+                    AdherenceExplainRow(
+                        icon = "📅",
+                        label = "Dose-Based Tracking",
+                        desc = "Every pill counts. Taking 1 out of 3 scheduled doses shows 33% progress immediately."
                     )
                     Spacer(modifier = Modifier.height(12.dp))
                     AdherenceExplainRow(
-                        icon = "📅",
-                        label = "Today's Progress",
-                        desc = "Medicines marked Taken today ÷ total active medicines. Resets to 0 each morning."
-                    )
-                    Spacer(modifier = Modifier.height(10.dp))
-                    AdherenceExplainRow(
-                        icon = "📈",
+                        icon = "📉",
                         label = "Overall Adherence",
-                        desc = "Cumulative: every dose you ever took ÷ every dose ever scheduled. Never resets — grows more accurate over time."
+                        desc = "The cumulative accuracy of your entire medication history."
                     )
-                    Spacer(modifier = Modifier.height(10.dp))
+                    Spacer(modifier = Modifier.height(12.dp))
                     AdherenceExplainRow(
                         icon = "🔥",
-                        label = "Streak",
-                        desc = "Consecutive days where you took ALL scheduled doses with no misses."
+                        label = "Streak Requirement",
+                        desc = "You must take 100% of your daily doses to maintain a streak."
                     )
                 }
             }
