@@ -1,0 +1,283 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.nextpill"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="34" />
+10
+11    <!-- Permissions for Camera, Reading images, and Alarms/Notifications -->
+12    <uses-permission android:name="android.permission.INTERNET" />
+12-->C:\Users\muham\.gemini\antigravity\scratch\NextPill\app\src\main\AndroidManifest.xml:6:5-67
+12-->C:\Users\muham\.gemini\antigravity\scratch\NextPill\app\src\main\AndroidManifest.xml:6:22-64
+13    <uses-permission android:name="android.permission.CAMERA" />
+13-->C:\Users\muham\.gemini\antigravity\scratch\NextPill\app\src\main\AndroidManifest.xml:7:5-65
+13-->C:\Users\muham\.gemini\antigravity\scratch\NextPill\app\src\main\AndroidManifest.xml:7:22-62
+14    <uses-permission
+14-->C:\Users\muham\.gemini\antigravity\scratch\NextPill\app\src\main\AndroidManifest.xml:8:5-107
+15        android:name="android.permission.READ_EXTERNAL_STORAGE"
+15-->C:\Users\muham\.gemini\antigravity\scratch\NextPill\app\src\main\AndroidManifest.xml:8:22-77
+16        android:maxSdkVersion="32" />
+16-->C:\Users\muham\.gemini\antigravity\scratch\NextPill\app\src\main\AndroidManifest.xml:8:78-104
+17    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+17-->C:\Users\muham\.gemini\antigravity\scratch\NextPill\app\src\main\AndroidManifest.xml:9:5-76
+17-->C:\Users\muham\.gemini\antigravity\scratch\NextPill\app\src\main\AndroidManifest.xml:9:22-73
+18    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+18-->C:\Users\muham\.gemini\antigravity\scratch\NextPill\app\src\main\AndroidManifest.xml:10:5-77
+18-->C:\Users\muham\.gemini\antigravity\scratch\NextPill\app\src\main\AndroidManifest.xml:10:22-74
+19    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+19-->C:\Users\muham\.gemini\antigravity\scratch\NextPill\app\src\main\AndroidManifest.xml:11:5-79
+19-->C:\Users\muham\.gemini\antigravity\scratch\NextPill\app\src\main\AndroidManifest.xml:11:22-76
+20    <uses-permission android:name="android.permission.USE_EXACT_ALARM" />
+20-->C:\Users\muham\.gemini\antigravity\scratch\NextPill\app\src\main\AndroidManifest.xml:12:5-74
+20-->C:\Users\muham\.gemini\antigravity\scratch\NextPill\app\src\main\AndroidManifest.xml:12:22-71
+21
+22    <permission
+22-->[androidx.core:core:1.12.0] C:\Users\muham\.gradle\caches\transforms-3\2ae4e510683b6dcc60ba090f61b7bb73\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+23        android:name="com.example.nextpill.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+23-->[androidx.core:core:1.12.0] C:\Users\muham\.gradle\caches\transforms-3\2ae4e510683b6dcc60ba090f61b7bb73\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+24        android:protectionLevel="signature" />
+24-->[androidx.core:core:1.12.0] C:\Users\muham\.gradle\caches\transforms-3\2ae4e510683b6dcc60ba090f61b7bb73\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+25
+26    <uses-permission android:name="com.example.nextpill.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" /> <!-- Although the *SdkVersion is captured in gradle build files, this is required for non gradle builds -->
+26-->[androidx.core:core:1.12.0] C:\Users\muham\.gradle\caches\transforms-3\2ae4e510683b6dcc60ba090f61b7bb73\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+26-->[androidx.core:core:1.12.0] C:\Users\muham\.gradle\caches\transforms-3\2ae4e510683b6dcc60ba090f61b7bb73\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+27    <!-- <uses-sdk android:minSdkVersion="14"/> -->
+28    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+28-->[com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\muham\.gradle\caches\transforms-3\96f3fbde22eaeb3a3a71a91b050df3f4\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:25:5-79
+28-->[com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\muham\.gradle\caches\transforms-3\96f3fbde22eaeb3a3a71a91b050df3f4\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:25:22-76
+29
+30    <application
+30-->C:\Users\muham\.gemini\antigravity\scratch\NextPill\app\src\main\AndroidManifest.xml:14:5-37:19
+31        android:allowBackup="true"
+31-->C:\Users\muham\.gemini\antigravity\scratch\NextPill\app\src\main\AndroidManifest.xml:15:9-35
+32        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+32-->[androidx.core:core:1.12.0] C:\Users\muham\.gradle\caches\transforms-3\2ae4e510683b6dcc60ba090f61b7bb73\transformed\core-1.12.0\AndroidManifest.xml:28:18-86
+33        android:dataExtractionRules="@xml/data_extraction_rules"
+33-->C:\Users\muham\.gemini\antigravity\scratch\NextPill\app\src\main\AndroidManifest.xml:16:9-65
+34        android:debuggable="true"
+35        android:extractNativeLibs="false"
+36        android:fullBackupContent="@xml/backup_rules"
+36-->C:\Users\muham\.gemini\antigravity\scratch\NextPill\app\src\main\AndroidManifest.xml:17:9-54
+37        android:icon="@android:drawable/sym_def_app_icon"
+37-->C:\Users\muham\.gemini\antigravity\scratch\NextPill\app\src\main\AndroidManifest.xml:18:9-58
+38        android:label="@string/app_name"
+38-->C:\Users\muham\.gemini\antigravity\scratch\NextPill\app\src\main\AndroidManifest.xml:19:9-41
+39        android:roundIcon="@android:drawable/sym_def_app_icon"
+39-->C:\Users\muham\.gemini\antigravity\scratch\NextPill\app\src\main\AndroidManifest.xml:20:9-63
+40        android:supportsRtl="true"
+40-->C:\Users\muham\.gemini\antigravity\scratch\NextPill\app\src\main\AndroidManifest.xml:21:9-35
+41        android:testOnly="true"
+42        android:theme="@style/Theme.NextPill" >
+42-->C:\Users\muham\.gemini\antigravity\scratch\NextPill\app\src\main\AndroidManifest.xml:22:9-46
+43        <activity
+43-->C:\Users\muham\.gemini\antigravity\scratch\NextPill\app\src\main\AndroidManifest.xml:24:9-32:20
+44            android:name="com.example.nextpill.MainActivity"
+44-->C:\Users\muham\.gemini\antigravity\scratch\NextPill\app\src\main\AndroidManifest.xml:25:13-41
+45            android:exported="true"
+45-->C:\Users\muham\.gemini\antigravity\scratch\NextPill\app\src\main\AndroidManifest.xml:26:13-36
+46            android:theme="@style/Theme.NextPill" >
+46-->C:\Users\muham\.gemini\antigravity\scratch\NextPill\app\src\main\AndroidManifest.xml:27:13-50
+47            <intent-filter>
+47-->C:\Users\muham\.gemini\antigravity\scratch\NextPill\app\src\main\AndroidManifest.xml:28:13-31:29
+48                <action android:name="android.intent.action.MAIN" />
+48-->C:\Users\muham\.gemini\antigravity\scratch\NextPill\app\src\main\AndroidManifest.xml:29:17-69
+48-->C:\Users\muham\.gemini\antigravity\scratch\NextPill\app\src\main\AndroidManifest.xml:29:25-66
+49
+50                <category android:name="android.intent.category.LAUNCHER" />
+50-->C:\Users\muham\.gemini\antigravity\scratch\NextPill\app\src\main\AndroidManifest.xml:30:17-77
+50-->C:\Users\muham\.gemini\antigravity\scratch\NextPill\app\src\main\AndroidManifest.xml:30:27-74
+51            </intent-filter>
+52        </activity>
+53
+54        <!-- Receiver for reminders -->
+55        <receiver
+55-->C:\Users\muham\.gemini\antigravity\scratch\NextPill\app\src\main\AndroidManifest.xml:35:9-89
+56            android:name="com.example.nextpill.reminders.ReminderReceiver"
+56-->C:\Users\muham\.gemini\antigravity\scratch\NextPill\app\src\main\AndroidManifest.xml:35:19-61
+57            android:exported="false" />
+57-->C:\Users\muham\.gemini\antigravity\scratch\NextPill\app\src\main\AndroidManifest.xml:35:62-86
+58        <receiver
+58-->C:\Users\muham\.gemini\antigravity\scratch\NextPill\app\src\main\AndroidManifest.xml:36:9-87
+59            android:name="com.example.nextpill.reminders.SnoozeReceiver"
+59-->C:\Users\muham\.gemini\antigravity\scratch\NextPill\app\src\main\AndroidManifest.xml:36:19-59
+60            android:exported="false" />
+60-->C:\Users\muham\.gemini\antigravity\scratch\NextPill\app\src\main\AndroidManifest.xml:36:60-84
+61
+62        <activity
+62-->[androidx.compose.ui:ui-test-manifest:1.5.4] C:\Users\muham\.gradle\caches\transforms-3\e6757ed5e394df5d467d1c368ad310b3\transformed\ui-test-manifest-1.5.4\AndroidManifest.xml:23:9-25:39
+63            android:name="androidx.activity.ComponentActivity"
+63-->[androidx.compose.ui:ui-test-manifest:1.5.4] C:\Users\muham\.gradle\caches\transforms-3\e6757ed5e394df5d467d1c368ad310b3\transformed\ui-test-manifest-1.5.4\AndroidManifest.xml:24:13-63
+64            android:exported="true" />
+64-->[androidx.compose.ui:ui-test-manifest:1.5.4] C:\Users\muham\.gradle\caches\transforms-3\e6757ed5e394df5d467d1c368ad310b3\transformed\ui-test-manifest-1.5.4\AndroidManifest.xml:25:13-36
+65        <activity
+65-->[androidx.compose.ui:ui-tooling-android:1.5.4] C:\Users\muham\.gradle\caches\transforms-3\5cc3f5612b2ceb6387f4aab07e5b76c1\transformed\ui-tooling-release\AndroidManifest.xml:23:9-25:39
+66            android:name="androidx.compose.ui.tooling.PreviewActivity"
+66-->[androidx.compose.ui:ui-tooling-android:1.5.4] C:\Users\muham\.gradle\caches\transforms-3\5cc3f5612b2ceb6387f4aab07e5b76c1\transformed\ui-tooling-release\AndroidManifest.xml:24:13-71
+67            android:exported="true" />
+67-->[androidx.compose.ui:ui-tooling-android:1.5.4] C:\Users\muham\.gradle\caches\transforms-3\5cc3f5612b2ceb6387f4aab07e5b76c1\transformed\ui-tooling-release\AndroidManifest.xml:25:13-36
+68
+69        <service
+69-->[com.google.android.gms:play-services-mlkit-text-recognition-common:19.0.0] C:\Users\muham\.gradle\caches\transforms-3\0d6ff73d7019efcc911bd52cee51053f\transformed\play-services-mlkit-text-recognition-common-19.0.0\AndroidManifest.xml:9:9-15:19
+70            android:name="com.google.mlkit.common.internal.MlKitComponentDiscoveryService"
+70-->[com.google.android.gms:play-services-mlkit-text-recognition-common:19.0.0] C:\Users\muham\.gradle\caches\transforms-3\0d6ff73d7019efcc911bd52cee51053f\transformed\play-services-mlkit-text-recognition-common-19.0.0\AndroidManifest.xml:10:13-91
+71            android:directBootAware="true"
+71-->[com.google.mlkit:common:18.8.0] C:\Users\muham\.gradle\caches\transforms-3\c8f196ed40d126733945bd9c9a243e24\transformed\common-18.8.0\AndroidManifest.xml:17:13-43
+72            android:exported="false" >
+72-->[com.google.android.gms:play-services-mlkit-text-recognition-common:19.0.0] C:\Users\muham\.gradle\caches\transforms-3\0d6ff73d7019efcc911bd52cee51053f\transformed\play-services-mlkit-text-recognition-common-19.0.0\AndroidManifest.xml:11:13-37
+73            <meta-data
+73-->[com.google.android.gms:play-services-mlkit-text-recognition-common:19.0.0] C:\Users\muham\.gradle\caches\transforms-3\0d6ff73d7019efcc911bd52cee51053f\transformed\play-services-mlkit-text-recognition-common-19.0.0\AndroidManifest.xml:12:13-14:85
+74                android:name="com.google.firebase.components:com.google.mlkit.vision.text.internal.TextRegistrar"
+74-->[com.google.android.gms:play-services-mlkit-text-recognition-common:19.0.0] C:\Users\muham\.gradle\caches\transforms-3\0d6ff73d7019efcc911bd52cee51053f\transformed\play-services-mlkit-text-recognition-common-19.0.0\AndroidManifest.xml:13:17-114
+75                android:value="com.google.firebase.components.ComponentRegistrar" />
+75-->[com.google.android.gms:play-services-mlkit-text-recognition-common:19.0.0] C:\Users\muham\.gradle\caches\transforms-3\0d6ff73d7019efcc911bd52cee51053f\transformed\play-services-mlkit-text-recognition-common-19.0.0\AndroidManifest.xml:14:17-82
+76            <meta-data
+76-->[com.google.mlkit:vision-common:17.3.0] C:\Users\muham\.gradle\caches\transforms-3\db90eef648d3f3f97f28c651c0d7975d\transformed\vision-common-17.3.0\AndroidManifest.xml:12:13-14:85
+77                android:name="com.google.firebase.components:com.google.mlkit.vision.common.internal.VisionCommonRegistrar"
+77-->[com.google.mlkit:vision-common:17.3.0] C:\Users\muham\.gradle\caches\transforms-3\db90eef648d3f3f97f28c651c0d7975d\transformed\vision-common-17.3.0\AndroidManifest.xml:13:17-124
+78                android:value="com.google.firebase.components.ComponentRegistrar" />
+78-->[com.google.mlkit:vision-common:17.3.0] C:\Users\muham\.gradle\caches\transforms-3\db90eef648d3f3f97f28c651c0d7975d\transformed\vision-common-17.3.0\AndroidManifest.xml:14:17-82
+79            <meta-data
+79-->[com.google.mlkit:common:18.8.0] C:\Users\muham\.gradle\caches\transforms-3\c8f196ed40d126733945bd9c9a243e24\transformed\common-18.8.0\AndroidManifest.xml:20:13-22:85
+80                android:name="com.google.firebase.components:com.google.mlkit.common.internal.CommonComponentRegistrar"
+80-->[com.google.mlkit:common:18.8.0] C:\Users\muham\.gradle\caches\transforms-3\c8f196ed40d126733945bd9c9a243e24\transformed\common-18.8.0\AndroidManifest.xml:21:17-120
+81                android:value="com.google.firebase.components.ComponentRegistrar" />
+81-->[com.google.mlkit:common:18.8.0] C:\Users\muham\.gradle\caches\transforms-3\c8f196ed40d126733945bd9c9a243e24\transformed\common-18.8.0\AndroidManifest.xml:22:17-82
+82        </service>
+83
+84        <provider
+84-->[com.google.mlkit:common:18.8.0] C:\Users\muham\.gradle\caches\transforms-3\c8f196ed40d126733945bd9c9a243e24\transformed\common-18.8.0\AndroidManifest.xml:9:9-13:38
+85            android:name="com.google.mlkit.common.internal.MlKitInitProvider"
+85-->[com.google.mlkit:common:18.8.0] C:\Users\muham\.gradle\caches\transforms-3\c8f196ed40d126733945bd9c9a243e24\transformed\common-18.8.0\AndroidManifest.xml:10:13-78
+86            android:authorities="com.example.nextpill.mlkitinitprovider"
+86-->[com.google.mlkit:common:18.8.0] C:\Users\muham\.gradle\caches\transforms-3\c8f196ed40d126733945bd9c9a243e24\transformed\common-18.8.0\AndroidManifest.xml:11:13-69
+87            android:exported="false"
+87-->[com.google.mlkit:common:18.8.0] C:\Users\muham\.gradle\caches\transforms-3\c8f196ed40d126733945bd9c9a243e24\transformed\common-18.8.0\AndroidManifest.xml:12:13-37
+88            android:initOrder="99" />
+88-->[com.google.mlkit:common:18.8.0] C:\Users\muham\.gradle\caches\transforms-3\c8f196ed40d126733945bd9c9a243e24\transformed\common-18.8.0\AndroidManifest.xml:13:13-35
+89
+90        <activity
+90-->[com.google.android.gms:play-services-base:18.1.0] C:\Users\muham\.gradle\caches\transforms-3\9e363bf42046e6c84df0976de877cf2e\transformed\play-services-base-18.1.0\AndroidManifest.xml:20:9-22:45
+91            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+91-->[com.google.android.gms:play-services-base:18.1.0] C:\Users\muham\.gradle\caches\transforms-3\9e363bf42046e6c84df0976de877cf2e\transformed\play-services-base-18.1.0\AndroidManifest.xml:20:19-85
+92            android:exported="false"
+92-->[com.google.android.gms:play-services-base:18.1.0] C:\Users\muham\.gradle\caches\transforms-3\9e363bf42046e6c84df0976de877cf2e\transformed\play-services-base-18.1.0\AndroidManifest.xml:22:19-43
+93            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+93-->[com.google.android.gms:play-services-base:18.1.0] C:\Users\muham\.gradle\caches\transforms-3\9e363bf42046e6c84df0976de877cf2e\transformed\play-services-base-18.1.0\AndroidManifest.xml:21:19-78
+94
+95        <meta-data
+95-->[com.google.android.gms:play-services-basement:18.1.0] C:\Users\muham\.gradle\caches\transforms-3\78f35e6e924949bbb52e5453b99e6076\transformed\play-services-basement-18.1.0\AndroidManifest.xml:21:9-23:69
+96            android:name="com.google.android.gms.version"
+96-->[com.google.android.gms:play-services-basement:18.1.0] C:\Users\muham\.gradle\caches\transforms-3\78f35e6e924949bbb52e5453b99e6076\transformed\play-services-basement-18.1.0\AndroidManifest.xml:22:13-58
+97            android:value="@integer/google_play_services_version" />
+97-->[com.google.android.gms:play-services-basement:18.1.0] C:\Users\muham\.gradle\caches\transforms-3\78f35e6e924949bbb52e5453b99e6076\transformed\play-services-basement-18.1.0\AndroidManifest.xml:23:13-66
+98
+99        <provider
+99-->[androidx.emoji2:emoji2:1.4.0] C:\Users\muham\.gradle\caches\transforms-3\586b9b8c1c2f7ed5275349a86b09596b\transformed\emoji2-1.4.0\AndroidManifest.xml:24:9-32:20
+100            android:name="androidx.startup.InitializationProvider"
+100-->[androidx.emoji2:emoji2:1.4.0] C:\Users\muham\.gradle\caches\transforms-3\586b9b8c1c2f7ed5275349a86b09596b\transformed\emoji2-1.4.0\AndroidManifest.xml:25:13-67
+101            android:authorities="com.example.nextpill.androidx-startup"
+101-->[androidx.emoji2:emoji2:1.4.0] C:\Users\muham\.gradle\caches\transforms-3\586b9b8c1c2f7ed5275349a86b09596b\transformed\emoji2-1.4.0\AndroidManifest.xml:26:13-68
+102            android:exported="false" >
+102-->[androidx.emoji2:emoji2:1.4.0] C:\Users\muham\.gradle\caches\transforms-3\586b9b8c1c2f7ed5275349a86b09596b\transformed\emoji2-1.4.0\AndroidManifest.xml:27:13-37
+103            <meta-data
+103-->[androidx.emoji2:emoji2:1.4.0] C:\Users\muham\.gradle\caches\transforms-3\586b9b8c1c2f7ed5275349a86b09596b\transformed\emoji2-1.4.0\AndroidManifest.xml:29:13-31:52
+104                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+104-->[androidx.emoji2:emoji2:1.4.0] C:\Users\muham\.gradle\caches\transforms-3\586b9b8c1c2f7ed5275349a86b09596b\transformed\emoji2-1.4.0\AndroidManifest.xml:30:17-75
+105                android:value="androidx.startup" />
+105-->[androidx.emoji2:emoji2:1.4.0] C:\Users\muham\.gradle\caches\transforms-3\586b9b8c1c2f7ed5275349a86b09596b\transformed\emoji2-1.4.0\AndroidManifest.xml:31:17-49
+106            <meta-data
+106-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\muham\.gradle\caches\transforms-3\9e2c30e91cba57212d685667f03e953b\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:29:13-31:52
+107                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+107-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\muham\.gradle\caches\transforms-3\9e2c30e91cba57212d685667f03e953b\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:30:17-78
+108                android:value="androidx.startup" />
+108-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\muham\.gradle\caches\transforms-3\9e2c30e91cba57212d685667f03e953b\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:31:17-49
+109            <meta-data
+109-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\muham\.gradle\caches\transforms-3\4ccf7e840044695a7a0c86343002d06c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+110                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+110-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\muham\.gradle\caches\transforms-3\4ccf7e840044695a7a0c86343002d06c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+111                android:value="androidx.startup" />
+111-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\muham\.gradle\caches\transforms-3\4ccf7e840044695a7a0c86343002d06c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+112        </provider>
+113
+114        <service
+114-->[androidx.room:room-runtime:2.6.0] C:\Users\muham\.gradle\caches\transforms-3\291cf55cfb0af2e2d2d4112b2c7ae866\transformed\room-runtime-2.6.0\AndroidManifest.xml:24:9-28:63
+115            android:name="androidx.room.MultiInstanceInvalidationService"
+115-->[androidx.room:room-runtime:2.6.0] C:\Users\muham\.gradle\caches\transforms-3\291cf55cfb0af2e2d2d4112b2c7ae866\transformed\room-runtime-2.6.0\AndroidManifest.xml:25:13-74
+116            android:directBootAware="true"
+116-->[androidx.room:room-runtime:2.6.0] C:\Users\muham\.gradle\caches\transforms-3\291cf55cfb0af2e2d2d4112b2c7ae866\transformed\room-runtime-2.6.0\AndroidManifest.xml:26:13-43
+117            android:exported="false" />
+117-->[androidx.room:room-runtime:2.6.0] C:\Users\muham\.gradle\caches\transforms-3\291cf55cfb0af2e2d2d4112b2c7ae866\transformed\room-runtime-2.6.0\AndroidManifest.xml:27:13-37
+118
+119        <receiver
+119-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\muham\.gradle\caches\transforms-3\4ccf7e840044695a7a0c86343002d06c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+120            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+120-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\muham\.gradle\caches\transforms-3\4ccf7e840044695a7a0c86343002d06c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+121            android:directBootAware="false"
+121-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\muham\.gradle\caches\transforms-3\4ccf7e840044695a7a0c86343002d06c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+122            android:enabled="true"
+122-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\muham\.gradle\caches\transforms-3\4ccf7e840044695a7a0c86343002d06c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+123            android:exported="true"
+123-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\muham\.gradle\caches\transforms-3\4ccf7e840044695a7a0c86343002d06c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+124            android:permission="android.permission.DUMP" >
+124-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\muham\.gradle\caches\transforms-3\4ccf7e840044695a7a0c86343002d06c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+125            <intent-filter>
+125-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\muham\.gradle\caches\transforms-3\4ccf7e840044695a7a0c86343002d06c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+126                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+126-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\muham\.gradle\caches\transforms-3\4ccf7e840044695a7a0c86343002d06c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+126-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\muham\.gradle\caches\transforms-3\4ccf7e840044695a7a0c86343002d06c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+127            </intent-filter>
+128            <intent-filter>
+128-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\muham\.gradle\caches\transforms-3\4ccf7e840044695a7a0c86343002d06c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+129                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+129-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\muham\.gradle\caches\transforms-3\4ccf7e840044695a7a0c86343002d06c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+129-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\muham\.gradle\caches\transforms-3\4ccf7e840044695a7a0c86343002d06c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+130            </intent-filter>
+131            <intent-filter>
+131-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\muham\.gradle\caches\transforms-3\4ccf7e840044695a7a0c86343002d06c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+132                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+132-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\muham\.gradle\caches\transforms-3\4ccf7e840044695a7a0c86343002d06c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+132-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\muham\.gradle\caches\transforms-3\4ccf7e840044695a7a0c86343002d06c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+133            </intent-filter>
+134            <intent-filter>
+134-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\muham\.gradle\caches\transforms-3\4ccf7e840044695a7a0c86343002d06c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+135                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+135-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\muham\.gradle\caches\transforms-3\4ccf7e840044695a7a0c86343002d06c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+135-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\muham\.gradle\caches\transforms-3\4ccf7e840044695a7a0c86343002d06c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
+136            </intent-filter>
+137        </receiver>
+138
+139        <service
+139-->[com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\muham\.gradle\caches\transforms-3\96f3fbde22eaeb3a3a71a91b050df3f4\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:29:9-35:19
+140            android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery"
+140-->[com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\muham\.gradle\caches\transforms-3\96f3fbde22eaeb3a3a71a91b050df3f4\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:30:13-103
+141            android:exported="false" >
+141-->[com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\muham\.gradle\caches\transforms-3\96f3fbde22eaeb3a3a71a91b050df3f4\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:31:13-37
+142            <meta-data
+142-->[com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\muham\.gradle\caches\transforms-3\96f3fbde22eaeb3a3a71a91b050df3f4\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:32:13-34:39
+143                android:name="backend:com.google.android.datatransport.cct.CctBackendFactory"
+143-->[com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\muham\.gradle\caches\transforms-3\96f3fbde22eaeb3a3a71a91b050df3f4\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:33:17-94
+144                android:value="cct" />
+144-->[com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\muham\.gradle\caches\transforms-3\96f3fbde22eaeb3a3a71a91b050df3f4\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:34:17-36
+145        </service>
+146        <service
+146-->[com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\muham\.gradle\caches\transforms-3\81d0cce1337b5b8e22b4058b96d3bd85\transformed\transport-runtime-2.2.6\AndroidManifest.xml:26:9-30:19
+147            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService"
+147-->[com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\muham\.gradle\caches\transforms-3\81d0cce1337b5b8e22b4058b96d3bd85\transformed\transport-runtime-2.2.6\AndroidManifest.xml:27:13-117
+148            android:exported="false"
+148-->[com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\muham\.gradle\caches\transforms-3\81d0cce1337b5b8e22b4058b96d3bd85\transformed\transport-runtime-2.2.6\AndroidManifest.xml:28:13-37
+149            android:permission="android.permission.BIND_JOB_SERVICE" >
+149-->[com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\muham\.gradle\caches\transforms-3\81d0cce1337b5b8e22b4058b96d3bd85\transformed\transport-runtime-2.2.6\AndroidManifest.xml:29:13-69
+150        </service>
+151
+152        <receiver
+152-->[com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\muham\.gradle\caches\transforms-3\81d0cce1337b5b8e22b4058b96d3bd85\transformed\transport-runtime-2.2.6\AndroidManifest.xml:32:9-34:40
+153            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"
+153-->[com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\muham\.gradle\caches\transforms-3\81d0cce1337b5b8e22b4058b96d3bd85\transformed\transport-runtime-2.2.6\AndroidManifest.xml:33:13-132
+154            android:exported="false" />
+154-->[com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\muham\.gradle\caches\transforms-3\81d0cce1337b5b8e22b4058b96d3bd85\transformed\transport-runtime-2.2.6\AndroidManifest.xml:34:13-37
+155    </application>
+156
+157</manifest>
